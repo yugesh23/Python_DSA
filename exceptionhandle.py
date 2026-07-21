@@ -26,3 +26,43 @@
 #     raise ValueError("Number is negative")
 # else:
 #     print(a)
+#Task-2
+
+# try:
+#     l=[1,2,3,4,5,6,7,8,9,10]
+#     print(l[10])
+# except IndexError as i:
+#     print(i)
+# finally:
+#     print("done")   
+
+# try:
+#     a=int(input("Enter a Number"))
+#     while a>0:
+#         print(a)
+# except ValueError as e:
+#     print(e)
+# finally:
+#     print("Done")
+
+# try:
+#     a=int(input("Enter a number"))
+#     while a>0:
+#         print(a)
+#         a-=1
+# except ValueError as e:
+#     print(e)
+# finally:
+#     print("Done")
+
+while True:
+    try:
+        a=int(input("Enter a number"))
+        while a>0:
+            print(a)
+            a-=1
+    except ValueError as e:
+        print(e)
+    finally:
+        print("Done")
+        
