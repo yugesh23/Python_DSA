@@ -34,13 +34,15 @@
 #     print()
 
 #Armstrong Number
-n=153
-sum=0
-while n>0:
-    d=n//10
-    sum+=d**3
-    n=n%10
-if n==sum:
-    print("Armstrong Number")
-else:
-    print("Not a Armstrong Number") 
+# n=153
+# original=n
+# total=0
+# while n>0:
+#     d=n%10
+#     total+=d**3
+#     n//=10
+# if original==total:
+#     print("Armstrong Number")
+# else:
+#     print("Not a Armstrong Number") 
+
